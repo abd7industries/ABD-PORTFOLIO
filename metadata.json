@@ -1,0 +1,6 @@
+{
+  "name": "Abdullah — Portfolio",
+  "description": "Personal portfolio of Abdullah, a final-year Electronics and Communication Engineering student building projects that connect hardware and AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
