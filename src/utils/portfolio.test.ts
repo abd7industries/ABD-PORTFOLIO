@@ -88,11 +88,11 @@ test('portfolio data contains strictly unique project IDs and all 12 listed skil
 
 test('project image mappings match attached assets exactly', () => {
   const byId = Object.fromEntries(PROJECTS.map((p) => [p.id, p.imagePath]));
-  assert.equal(byId['sense-book'], '/assets/aistudio/image_3d5a9f56.png');
-  assert.equal(byId['soul-link'], '/assets/aistudio/image_6cc2745e.png');
-  assert.equal(byId['home-appliance-visualiser'], '/assets/aistudio/image_1a1caa0e.png');
-  assert.equal(byId['theatre-view-quiz'], '/assets/aistudio/image_939d7471.png');
-  assert.equal(byId['women-safety-sos'], '/assets/aistudio/image_21ab53cd.png');
+  assert.equal(byId['sense-book'], '/assets/aistudio/image_3d5a9f56.webp');
+  assert.equal(byId['soul-link'], '/assets/aistudio/image_6cc2745e.webp');
+  assert.equal(byId['home-appliance-visualiser'], '/assets/aistudio/image_1a1caa0e.webp');
+  assert.equal(byId['theatre-view-quiz'], '/assets/aistudio/image_939d7471.webp');
+  assert.equal(byId['women-safety-sos'], '/assets/aistudio/image_21ab53cd.webp');
   assert.equal(byId['wireless-power-transfer'], undefined);
 });
 

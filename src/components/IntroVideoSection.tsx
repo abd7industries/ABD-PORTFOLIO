@@ -10,9 +10,9 @@ import {
 import { AboutMeModal } from './AboutMeModal';
 import { SectionTraces } from './SectionTraces';
 
-const INTRO_VIDEO_SRC = '/assets/aistudio/me_video_e835ff17.mp4';
+const INTRO_VIDEO_SRC = '/intro.mp4';
 const INTRO_PHOTO_SRC =
-  '/assets/aistudio/Dressing_man_in_grey_blazer_22cb07e5_cdff3ea7.png';
+  '/assets/aistudio/Dressing_man_in_grey_blazer_22cb07e5_cdff3ea7.webp';
 
 export function IntroVideoSection() {
   const sectionRef = useRef<HTMLElement>(null);

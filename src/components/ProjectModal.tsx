@@ -77,6 +77,9 @@ export function ProjectModal({
                   onError={() => setImageError(true)}
                   className="h-full w-full object-contain"
                 />
+                <span className="pointer-events-none absolute bottom-3 left-3 rounded border border-[#1E3354]/60 bg-[#0A1120]/85 px-2 py-0.5 text-[11px] font-medium leading-tight text-[#E2E8F0] backdrop-blur-sm">
+                  Concept illustration
+                </span>
                 <span
                   aria-hidden="true"
                   className="pointer-events-none absolute bottom-3 right-3 inline-flex h-8 w-8 items-center justify-center rounded-md border border-[#1E3354]/40 bg-[#0A1120]/85 text-[#67E8F9] shadow-sm transition-colors group-hover:border-[#22D3EE] group-hover:text-white"

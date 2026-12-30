@@ -50,9 +50,14 @@ export function ImageLightbox({ image, onClose }: ImageLightboxProps) {
       {image && (
         <div className="relative flex flex-col">
           <div className="flex items-center justify-between gap-4 border-b border-[#1E3354] px-5 py-3.5">
-            <p className="truncate font-display text-base font-semibold text-white">
-              {image.title}
-            </p>
+            <div className="min-w-0">
+              <p className="truncate font-display text-base font-semibold text-white">
+                {image.title}
+              </p>
+              <p className="mt-0.5 text-xs font-medium text-[#94A3B8]">
+                Concept illustration
+              </p>
+            </div>
             <button
               type="button"
               onClick={onClose}
@@ -63,7 +68,7 @@ export function ImageLightbox({ image, onClose }: ImageLightboxProps) {
             </button>
           </div>
 
-          <div className="flex items-center justify-center bg-[#0A1120] p-3 sm:p-5">
+          <div className="relative flex items-center justify-center bg-[#0A1120] p-3 sm:p-5">
             <img
               src={image.src}
               alt={image.alt}

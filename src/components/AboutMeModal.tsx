@@ -104,7 +104,7 @@ export function AboutMeModal({ open, onClose }: AboutMeModalProps) {
           <div className="flex shrink-0 items-center justify-between gap-4 border-b border-[#1E3354] bg-[#0C1628] px-5 py-4 sm:px-6">
             <div className="flex items-center gap-3 min-w-0">
               <img
-                src="/assets/aistudio/Dressing_man_in_grey_blazer_22cb07e5_cdff3ea7.png"
+                src="/assets/aistudio/Dressing_man_in_grey_blazer_22cb07e5_cdff3ea7.webp"
                 alt="Abdullah"
                 referrerPolicy="no-referrer"
                 className="h-10 w-10 shrink-0 rounded-full border border-[#22D3EE]/50 object-cover object-[70%_28%]"

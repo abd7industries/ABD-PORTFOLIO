@@ -42,7 +42,7 @@ export const PROFILE = {
   name: 'Abdullah',
   heroKicker: 'ECE Engineer in the making · AI Builder · Intern at Cubetronix',
   tagline: 'I build things that connect hardware and AI.',
-  photoPath: '/assets/aistudio/ME_cdf0fa1f.png',
+  photoPath: '/assets/aistudio/ME_cdf0fa1f.webp',
   photoAlt: 'Portrait of Abdullah',
   aboutSummary:
     'Final-year Electronics and Communication Engineering student at Aalim Muhammed Salegh College of Engineering, Chennai (2023-2027). Intern at Cubetronix.',
@@ -110,7 +110,7 @@ export const PROJECTS: ProjectItem[] = [
     tech: ['Arduino', 'RFID', 'Flask', 'React', 'Gemini'],
     categories: ['hardware', 'web'],
     visual: 'sense-book',
-    imagePath: '/assets/aistudio/image_3d5a9f56.png',
+    imagePath: '/assets/aistudio/image_3d5a9f56.webp',
     imageAlt: 'Sense Book interactive storybook illustration',
   },
   {
@@ -121,7 +121,7 @@ export const PROJECTS: ProjectItem[] = [
     tech: ['Gemini API', 'Firestore'],
     categories: ['web'],
     visual: 'soul-link',
-    imagePath: '/assets/aistudio/image_6cc2745e.png',
+    imagePath: '/assets/aistudio/image_6cc2745e.webp',
     imageAlt: 'Soul Link AI companion chat app illustration',
   },
   {
@@ -132,7 +132,7 @@ export const PROJECTS: ProjectItem[] = [
     tech: [],
     categories: ['web'],
     visual: 'appliance-visualiser',
-    imagePath: '/assets/aistudio/image_1a1caa0e.png',
+    imagePath: '/assets/aistudio/image_1a1caa0e.webp',
     imageAlt: 'Home Appliance Visualiser room preview illustration',
   },
   {
@@ -143,7 +143,7 @@ export const PROJECTS: ProjectItem[] = [
     tech: [],
     categories: ['web'],
     visual: 'theatre-quiz',
-    imagePath: '/assets/aistudio/image_939d7471.png',
+    imagePath: '/assets/aistudio/image_939d7471.webp',
     imageAlt: 'Theatre-View Video Player and Quiz Game illustration',
   },
   {
@@ -154,7 +154,7 @@ export const PROJECTS: ProjectItem[] = [
     tech: ['Arduino', 'HC-12'],
     categories: ['hardware'],
     visual: 'sos-network',
-    imagePath: '/assets/aistudio/image_21ab53cd.png',
+    imagePath: '/assets/aistudio/image_21ab53cd.webp',
     imageAlt: 'Women Safety SOS Network wearable alert illustration',
   },
   {

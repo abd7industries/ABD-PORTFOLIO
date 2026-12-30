@@ -128,6 +128,9 @@ export function ProjectsSection({
                         onError={() => handleImageError(project.id)}
                         className="h-full w-full object-contain transition-transform duration-200 ease-out group-hover:scale-[1.02]"
                       />
+                      <span className="pointer-events-none absolute bottom-2.5 left-2.5 rounded border border-[#1E3354]/60 bg-[#0A1120]/82 px-2 py-0.5 text-[11px] font-medium leading-tight text-[#E2E8F0] backdrop-blur-sm">
+                        Concept illustration
+                      </span>
                       <span
                         aria-hidden="true"
                         className="pointer-events-none absolute bottom-2.5 right-2.5 inline-flex h-8 w-8 items-center justify-center rounded-md border border-[#1E3354]/40 bg-[#0A1120]/80 text-[#67E8F9] backdrop-blur-sm transition-colors group-hover:border-[#22D3EE] group-hover:text-white"
